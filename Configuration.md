@@ -13,7 +13,7 @@ You can disable the check if you think it doesn't matter.
 
 ## searchMode
 
-The search mode for checking whitelist.
+The search mode for checking the whitelist.
 
 e.g. Setting to `PLAYER_UUID` will make Whitelistd use the player's UUID to verify
 
@@ -26,7 +26,7 @@ e.g. Setting to `PLAYER_UUID` will make Whitelistd use the player's UUID to veri
 Case sensitive while verifying by player name.
 
 **WARNING: Setting to `false` will make Whitelistd use lowercase names to store and verify,
-so changing this may invalidate some items in whitelist. Use it at your own risk.**
+so changing this may invalidate some items in the whitelist. Use it at your own risk.**
 
 **Default value**: `true`
 
@@ -39,6 +39,8 @@ Specify the implementation of search list storage.
 **Default value**: `JSON`
 
 **Supported values**: `JSON` / `HTTP` [StorageMode]
+
+**See also**: [Data Storage](https://github.com/ruattd/whitelistd/wiki/Data-Storage)
 
 ## storageArgs
 
