@@ -4,7 +4,7 @@ Welcome to the Whitelistd wiki!
 
 [Configuration](https://github.com/ruattd/whitelistd/wiki/Configuration)
 
-[Database](https://github.com/ruattd/whitelistd/wiki/Database)
+[Data Storage](https://github.com/ruattd/whitelistd/wiki/Data-Storage)
 
 ## Develop your own search list
 
