@@ -1,8 +1,10 @@
 Welcome to the Whitelistd wiki!
 
-## Configure the mod
+## Use the mod
 
 [Configuration](https://github.com/ruattd/whitelistd/wiki/Configuration)
+
+[Commands](https://github.com/ruattd/whitelistd/wiki/Commands)
 
 [Data Storage](https://github.com/ruattd/whitelistd/wiki/Data-Storage)
 
