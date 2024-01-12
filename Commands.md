@@ -8,12 +8,13 @@ Whitelistd management.
 
 **Alias**: `wld`
 
-**Usage**: `/whitelistd <add|remove|query> [player]`
+**Usage**: `/whitelistd <add|remove|query> [name] [uuid]`
 
 - `<add>` - Add the specific player to whitelist
 - `<remove>` - Remove the specific player from whitelist
 - `<query>` - Query whitelist using the specific player
-- `[player]` - The specific player, supported formats: `PlayerName` or `PlayerName{UUID}`
+- `[player]` - Name of the player
+- `[uuid]` - (Optional) UUID of the player
 
 **Usage**: `/whitelistd <on|off>`
 
@@ -26,6 +27,6 @@ Record feature: add player name to whitelist and supplement UUID when this playe
 
 Require `enableRecord` set to `true`, 
 
-**Usage**: `/record [player]`
+**Usage**: `/record [name]`
 
-- `[player]` - The specific player, only supporting `PlayerName` format
+- `[name]` - Name of the specific player
