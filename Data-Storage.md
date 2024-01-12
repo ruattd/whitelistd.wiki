@@ -2,6 +2,12 @@ Whitelistd supports 4 ways to store whitelist data: JSON, MySQL, MongoDB and HTT
 
 If they don't meet your needs, refer to [Development: SearchList](https://github.com/ruattd/whitelistd/wiki/Development#SearchList)
 
+Current progress:
+- [x] JSON
+- [ ] MySQL
+- [ ] MongoDB
+- [ ] HTTP API
+
 ## JSON
 
 The simplest way.
