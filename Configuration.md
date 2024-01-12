@@ -52,8 +52,16 @@ Arguments required by specific storage mode.
 
 ## enableRecord
 
-Enable Record feature
+Enable Record feature.
 
 **Default value**: `true`
 
-**Supported values**: `true` / `false` [boolean] 
+**Supported values**: `true` / `false` [boolean]
+
+## permissionLevel
+
+The permission level to use administration commands.
+
+**Default value**: `2`
+
+**Supported values**: Range from `1` to `4` in vanilla (or higher by some mod) [int]
