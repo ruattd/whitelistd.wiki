@@ -13,7 +13,7 @@ Whitelistd management.
 - `<add>` - Add the specific player to whitelist
 - `<remove>` - Remove the specific player from whitelist
 - `<query>` - Query whitelist using the specific player
-- `[player]` - Name of the player
+- `[name]` - Name of the player
 - `[uuid]` - (Optional) UUID of the player
 
 **Usage**: `/whitelistd <on|off>`
