@@ -1,5 +1,7 @@
 Welcome to the Whitelistd wiki!
 
+Whitelistd provides advanced whitelist management through an injection to Minecraft dedicated server.
+
 ## Use the mod
 
 [Configuration](https://github.com/ruattd/whitelistd/wiki/Configuration)
